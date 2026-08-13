@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tool-output/*
+!tool-output/.gitkeep
+coverage/
