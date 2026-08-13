@@ -1,0 +1,23 @@
+{
+  "name": "pulseboard-metrics-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "@hono/node-server": "^1.13.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2",
+    "oxlint": "^0.15.5",
+    "ts-unused-exports": "^11.0.1",
+    "license-checker-rseidelsohn": "^4.4.2",
+    "monocart-coverage-reports": "^2.12.1",
+    "@types/node": "^22.10.2"
+  }
+}
